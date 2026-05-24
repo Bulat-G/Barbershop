@@ -1,0 +1,53 @@
+.page_container {
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+}
+
+.filters {
+  background-color: #f9f9f9;
+  padding: 20px;
+  border-radius: 20px;
+  margin-bottom: 8px;
+}
+
+.calculate_button {
+  background-color: #ffbae9;
+  font-family: 'Sansation';
+  font-weight: 400;
+  font-size: 20px;
+  color: #240019;
+  border-radius: 20px;
+  border: 4px solid #ffbae9;
+  height: 62px;
+  min-width: 240px;
+
+  &:hover {
+    background-color: #ffeefa;
+    color: #240019;
+    border-color: transparent;
+  }
+
+  &:disabled {
+    border: 4px solid #b0b0b0;
+    background-color: #b0b0b0;
+  }
+}
+
+.back_button {
+  background-color: #ffbae9;
+  font-family: 'Sansation';
+  font-weight: 400;
+  color: #240019;
+  border-radius: 20px;
+  border: 4px solid #ffbae9;
+  height: 48px;
+  width: fit-content;
+  padding: 0 24px;
+
+  &:hover {
+    background-color: #ffeefa;
+    color: #240019;
+    border-color: transparent;
+  }
+}

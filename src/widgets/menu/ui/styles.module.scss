@@ -1,0 +1,13 @@
+div .button {
+  background-color: transparent;
+  color: var(--mantine-color-customColors-7);
+}
+
+div .button:hover {
+  background-color: var(--mantine-color-pink-2);
+  color: var(--mantine-color-customColors-7);
+}
+
+div .button:disabled {
+  color: var(--mantine-color-customColors-3);
+}

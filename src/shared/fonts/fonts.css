@@ -1,0 +1,35 @@
+@font-face {
+  font-family: 'IBMPlexSans';
+  src:
+    url('./IBMPlexSans.woff2') format('woff2'),
+    url('./IBMPlexSans.woff') format('woff');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'SansationLight';
+  src:
+    url('./SansationLight.woff2') format('woff2'),
+    url('./SansationLight.woff') format('woff');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Sansation';
+  src: url('./Sansation-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'SansationBold';
+  src: url('./Sansation-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}

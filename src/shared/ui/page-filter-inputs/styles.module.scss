@@ -1,0 +1,16 @@
+.input {
+  border-color: #ffbae9;
+  transition: box-shadow 0.2s ease;
+}
+
+.input[data-expanded] {
+  box-shadow: var(--mantine-shadow-sm);
+}
+
+.input[aria-expanded='true'] {
+  box-shadow: var(--mantine-shadow-sm);
+}
+
+.input:focus-within {
+  box-shadow: var(--mantine-shadow-xs);
+}

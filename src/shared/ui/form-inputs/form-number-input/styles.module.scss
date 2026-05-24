@@ -1,0 +1,15 @@
+.input:not([value='']) {
+  background-color: #ffeefa;
+}
+
+.input {
+  border: 2px solid #ffbae9;
+}
+
+.input[data-error='true'] {
+  border: 1px solid var(--mantine-color-error);
+}
+
+.input:focus-within {
+  box-shadow: var(--mantine-shadow-sm);
+}

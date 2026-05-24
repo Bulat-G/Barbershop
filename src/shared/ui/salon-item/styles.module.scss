@@ -1,0 +1,24 @@
+.container {
+  width: 100%;
+  background-color: #ffeefa;
+  border-radius: 20px;
+  box-shadow: var(--mantine-shadow-xs);
+  justify-content: space-between;
+  color: #240019;
+  transition: box-shadow 0.2s ease;
+
+  &:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  }
+}
+
+.salon_title {
+  font-family: 'Sansation', sans-serif;
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+  word-break: break-word;
+}
+
+.buttons_container {
+  align-self: center;
+}

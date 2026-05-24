@@ -1,0 +1,16 @@
+.input {
+  border: 2px solid #ffbae9;
+  padding: 12px;
+}
+
+.input:not(:placeholder-shown) {
+  background-color: #ffeefa;
+}
+
+.input[data-error='true'] {
+  border: 1px solid var(--mantine-color-error);
+}
+
+.input:focus-within {
+  box-shadow: var(--mantine-shadow-sm);
+}

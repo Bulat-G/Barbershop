@@ -1,0 +1,29 @@
+.formWrapper {
+  max-width: 420px;
+  width: 100%;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+
+  input[placeholder*='example@mail.com']::placeholder,
+  input[type='password']::placeholder {
+    color: rgb(165, 162, 162);
+  }
+
+  input[placeholder*='example@mail.com'],
+  input[type='password'] {
+    color: rgb(0, 0, 0);
+  }
+}
+
+.formStack {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  & > *:not(:last-child) {
+    min-height: 80px;
+  }
+}

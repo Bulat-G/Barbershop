@@ -1,0 +1,20 @@
+.input {
+  background-color: #ffeefa;
+  border: 2px solid transparent;
+}
+
+.input[data-error='true'] {
+  border: 1px solid var(--mantine-color-error);
+}
+
+.input[data-expanded] {
+  background-color: #ffbae9;
+}
+
+.input[aria-expanded='true'] {
+  background-color: #ffbae9;
+}
+
+.input:focus-within {
+  box-shadow: var(--mantine-shadow-sm);
+}

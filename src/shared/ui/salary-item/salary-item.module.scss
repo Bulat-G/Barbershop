@@ -1,0 +1,30 @@
+.card {
+  background-color: white;
+  border: 1px solid #ffeefa;
+  transition: box-shadow 0.2s ease;
+  box-shadow: var(--mantine-shadow-xs);
+
+  &:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  }
+}
+
+.salon_title {
+  font-family: 'SansationLight', sans-serif;
+  border-bottom: 2px solid #ffbae9;
+  padding-bottom: 8px;
+}
+
+.salary_block {
+  background-color: #f9f9f9;
+  padding: 12px 16px;
+  border-radius: 16px;
+  flex: 2;
+}
+
+.date_block {
+  background-color: #f9f9f9;
+  padding: 12px 16px;
+  border-radius: 16px;
+  flex: 1;
+}

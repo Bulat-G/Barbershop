@@ -1,0 +1,140 @@
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+
+  .mantine-Paper-root {
+    background-color: transparent;
+    border-color: none;
+  }
+
+  .mantine-UnstyledButton-root {
+    &:hover {
+      background-color: var(--mantine-color-pink-1);
+    }
+  }
+}
+
+.sidebar {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 20px;
+
+  @media (max-width: 768px) {
+    flex-direction: column;
+    gap: 16px;
+  }
+}
+
+.contentColumn {
+  display: flex;
+  flex-direction: column;
+  gap: var(--mantine-spacing-md);
+}
+
+.contentRow {
+  display: flex;
+  flex-direction: row;
+  gap: var(--mantine-spacing-md);
+  align-items: flex-start;
+  justify-content: space-between;
+  width: 100%;
+
+  @media (max-width: 992px) {
+    flex-direction: column;
+    gap: var(--mantine-spacing-md);
+  }
+}
+
+.datesColumn {
+  display: flex;
+  flex-direction: column;
+  gap: var(--mantine-spacing-md);
+  flex: 1;
+
+  @media (max-width: 768px) {
+    width: 100%;
+  }
+}
+
+.select {
+  width: 200px;
+
+  @media (max-width: 768px) {
+    width: 100%;
+  }
+}
+
+.label {
+  font-size: var(--mantine-font-size-sm);
+  font-family: var(--mantine-font-family);
+  font-weight: 500;
+}
+
+.list_item {
+  box-shadow: var(--mantine-shadow-xs);
+  transition: box-shadow 0.2s ease;
+
+  &:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  }
+}
+
+.taskActive {
+  background-color: var(--mantine-color-pink-2);
+}
+
+.taskActive_status {
+  background-color: var(--mantine-color-pink-5);
+  box-shadow: 0 3px 7px var(--mantine-color-pink-5);
+}
+
+.taskDone {
+  background-color: var(--mantine-color-pink-1);
+}
+
+.taskDone_status {
+  background-color: var(--mantine-color-pink-3);
+  box-shadow: 0 2px 5px var(--mantine-color-pink-3);
+}
+
+.taskCancelled {
+  background-color: var(--mantine-color-customColors-1);
+}
+
+.taskCancelled_status {
+  background-color: transparent;
+  box-shadow: 1px 2px 3px var(--mantine-color-gray-5);
+}
+
+.taskOverdue {
+  background-color: var(--mantine-color-pink-3);
+}
+
+.taskOverdue_status {
+  background-color: var(--mantine-color-pink-7);
+  box-shadow: 0 3px 7px var(--mantine-color-pink-8);
+}
+
+.taskDeleted {
+  background-color: var(--mantine-color-customColors-0);
+}
+
+.taskDeleted_status {
+  background-color: transparent;
+  box-shadow: 1px 2px 3px var(--mantine-color-customColors-8);
+}
+
+.buttonsContainer {
+  display: flex;
+  gap: 8px;
+}
+
+.taskItemContent {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
